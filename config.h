@@ -115,17 +115,20 @@ static const char *colorname[] = {
  * Default colors (colorname index)
  * foreground, background, cursor, reverse cursor
  */
-// Dark
+
+/* Dark */
+#if 0
 unsigned int defaultfg = 15;
 unsigned int defaultbg = 0;
 static unsigned int defaultcs = 15;
 static unsigned int defaultrcs = 0;
-
-// Bright
-// unsigned int defaultfg = 0;
-// unsigned int defaultbg = 15;
-// static unsigned int defaultcs = 8;
-// static unsigned int defaultrcs = 15;
+#else
+/* Bright */
+unsigned int defaultfg = 0;
+unsigned int defaultbg = 15;
+static unsigned int defaultcs = 8;
+static unsigned int defaultrcs = 15;
+#endif
 
 /*
  * Default shape of cursor
